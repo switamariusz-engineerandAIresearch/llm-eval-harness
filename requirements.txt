@@ -1,0 +1,6 @@
+# Versions used for the committed local run.
+# On a CPU-only machine, install torch from the CPU index first:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.24.1
+pytest==9.2.0

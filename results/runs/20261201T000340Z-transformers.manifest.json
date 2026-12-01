@@ -1,0 +1,36 @@
+{
+  "backend": "transformers",
+  "case_count": 14,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 64
+  },
+  "hardware": {
+    "cpu_count": 4,
+    "cpu_model": "Intel(R) Xeon(R) Processor",
+    "machine": "x86_64",
+    "mem_total_kib": 16387328,
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.24.1"
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "price_table": {
+    "currency": "USD",
+    "estimated": true,
+    "id": "reference-mini-chat-2025-11",
+    "input_usd_per_million_tokens": 0.15,
+    "notes": "Fixed monitoring rate card. Local inference is not billed. cost_estimated_usd applies these rates to measured token counts.",
+    "output_usd_per_million_tokens": 0.6
+  },
+  "run_id": "20261201T000340Z-transformers",
+  "tokenizer": "model",
+  "variants": [
+    "baseline",
+    "improved"
+  ]
+}

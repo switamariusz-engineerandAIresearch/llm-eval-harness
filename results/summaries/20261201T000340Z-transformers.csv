@@ -1,0 +1,3 @@
+run_id,created_at,backend,model,variant,n_cases,quality_mean,exact_match_rate,rubric_pass_rate,latency_mean_ms,latency_p50_ms,latency_p95_ms,prompt_tokens_sum,completion_tokens_sum,total_tokens_sum,prompt_tokens_mean,completion_tokens_mean,cost_estimated_usd,cost_is_estimated
+20261201T000340Z-transformers,2026-12-01T00:03:40Z,transformers,Qwen/Qwen2.5-0.5B-Instruct,baseline,14,0.6428571429,0.6428571429,0.6428571429,152.484852,119.051273,331.717599,849,56,905,60.642857,4.000000,0.000160950000,true
+20261201T000340Z-transformers,2026-12-01T00:03:40Z,transformers,Qwen/Qwen2.5-0.5B-Instruct,improved,14,0.3214285714,0.0000000000,0.6428571429,1139.116386,1042.295484,1705.764216,3621,495,4116,258.642857,35.357143,0.000840150000,true
